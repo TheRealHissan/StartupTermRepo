@@ -1,0 +1,6 @@
+names:
+- ball
+nc: 1
+path: C:\Users\hissa\Desktop\TestRepo\dataset_soccer
+train: images/train
+val: images/val
